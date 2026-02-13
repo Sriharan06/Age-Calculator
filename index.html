@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator | Birthday Checker</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <header class="page-title">
+        <h2>Simple Age Calculator App</h2>
+
+        <!-- History Toggle Button -->
+        <button class="menu-btn" onclick="toggleHistory()">⋮</button>
+    </header>
+
+    <!-- Sliding History Panel (Hidden by Default) -->
+    <div id="historyPanel" class="history-panel">
+        <h3>History</h3>
+        <ul id="history-list"></ul>
+    </div>
+
+    <!-- Main Box -->
+    <div class="container">
+        <h1 class="glow">Age Calculator</h1>
+
+        <!-- Floating Animated Input -->
+        <div class="input-box">
+            <input type="date" id="birthdate" required />
+            <label>Enter your birthdate</label>
+        </div>
+
+        <button onclick="calculateAge()">Calculate Age</button>
+        <p id="result"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
